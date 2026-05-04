@@ -1,0 +1,207 @@
+{
+  "title": "Dwuetapowy model ML do sygnalow intraday na WTI",
+  "symbol": "WTICO_USD",
+  "dataset_path": "/home/lukasz/Projekty/aitrade/.studia/PROJEKT/data/wti_intraday_dataset.parquet",
+  "dataset_rows": 121551,
+  "dataset_start": "2021-01-04",
+  "dataset_end": "2026-04-07",
+  "feature_count": 90,
+  "fold_count": 50,
+  "starting_capital": 1500.0,
+  "trade_threshold": 0.6,
+  "direction_threshold": 0.55,
+  "stop_loss_atr": 2.5,
+  "take_profit_atr": 2.0,
+  "mean_trade_hold_f1": 0.6085466601528875,
+  "mean_trade_hold_precision": 0.717991825947624,
+  "mean_trade_hold_recall": 0.533897846365075,
+  "mean_trade_hold_balanced_accuracy": 0.7018479445082741,
+  "mean_buy_sell_f1": 0.887422319872251,
+  "mean_buy_sell_precision": 0.8901313416789861,
+  "mean_buy_sell_recall": 0.8860330043396931,
+  "mean_buy_sell_balanced_accuracy": 0.8865528302566261,
+  "mean_profit_factor": 7.498074862637806,
+  "mean_net_profit_usd": 335.789473,
+  "mean_max_drawdown_pct": 0.008874553758131171,
+  "mean_trade_count": 814.34,
+  "top_trade_features": [
+    [
+      "hour_of_day_sin",
+      1376508.7199344635
+    ],
+    [
+      "session_progress",
+      750038.5481512547
+    ],
+    [
+      "ret_1_d",
+      669944.8771471977
+    ],
+    [
+      "ret_1_h4",
+      571815.6527993679
+    ],
+    [
+      "spread_vs_atr",
+      198854.64225792885
+    ],
+    [
+      "volume_trend",
+      190398.4548959732
+    ],
+    [
+      "atr_ratio_14_50",
+      151877.5816371441
+    ],
+    [
+      "atr_ratio_14_50_h1",
+      146487.39732408524
+    ],
+    [
+      "ret_1_h1",
+      124405.05611848831
+    ],
+    [
+      "ret_384",
+      118125.50224637985
+    ]
+  ],
+  "top_direction_features": [
+    [
+      "ret_1_d",
+      2117242.234122336
+    ],
+    [
+      "ret_1_h4",
+      684884.2772440314
+    ],
+    [
+      "ret_64",
+      513100.96854913235
+    ],
+    [
+      "price_vs_ema_50",
+      296236.479324162
+    ],
+    [
+      "session_progress",
+      182607.86853784323
+    ],
+    [
+      "ret_1_h1",
+      147095.6529750824
+    ],
+    [
+      "ema_slope_50",
+      118917.78597396612
+    ],
+    [
+      "price_vs_ema_200",
+      116341.54921913147
+    ],
+    [
+      "ret_96",
+      87144.40816617012
+    ],
+    [
+      "price_vs_ema_20",
+      83102.44721078873
+    ]
+  ],
+  "top_trade_shap_features": [
+    [
+      "hour_of_day_sin",
+      21.160074306901336
+    ],
+    [
+      "session_progress",
+      15.220674563382852
+    ],
+    [
+      "ret_1_d",
+      12.967423384625246
+    ],
+    [
+      "ret_1_h4",
+      10.886365111165759
+    ],
+    [
+      "spread_vs_atr",
+      7.180184588248341
+    ],
+    [
+      "atr_ratio_14_50",
+      5.744198145399455
+    ],
+    [
+      "atr_ratio_14_50_h1",
+      5.018711295811057
+    ],
+    [
+      "volume_trend",
+      4.555976566022581
+    ],
+    [
+      "ret_1_h1",
+      3.1464541175943674
+    ],
+    [
+      "yield_2y",
+      3.094297982378539
+    ]
+  ],
+  "top_direction_shap_features": [
+    [
+      "ret_1_d",
+      136.79677330489193
+    ],
+    [
+      "ret_1_h4",
+      60.00620768057049
+    ],
+    [
+      "ret_64",
+      34.362679429278266
+    ],
+    [
+      "ret_1_h1",
+      24.16644933141473
+    ],
+    [
+      "price_vs_ema_50",
+      17.15095703980241
+    ],
+    [
+      "price_vs_ema_200",
+      12.579026089341577
+    ],
+    [
+      "session_progress",
+      9.265257709178735
+    ],
+    [
+      "ret_4",
+      9.215223847382862
+    ],
+    [
+      "rsi_14_h4",
+      8.56374442838526
+    ],
+    [
+      "donchian_lower_pct",
+      8.246235196485122
+    ]
+  ],
+  "mean_bm_random_trade_count": 814.34,
+  "mean_bm_random_win_rate": 0.5090353916084773,
+  "mean_bm_random_net_profit_usd": -8.509195,
+  "mean_bm_random_profit_factor": 0.9737785240497179,
+  "mean_bm_random_max_drawdown_pct": 0.01967058741087768,
+  "mean_bm_buyhold_net_profit_usd": 9.871517667246833,
+  "mean_bm_buyhold_max_drawdown_pct": 0.15904035222636914,
+  "mean_bm_nofilter_trade_count": 3798.48,
+  "mean_bm_nofilter_win_rate": 0.7320655291342943,
+  "mean_bm_nofilter_net_profit_usd": 887.484034,
+  "mean_bm_nofilter_profit_factor": 2.8524762366557646,
+  "mean_bm_nofilter_max_drawdown_pct": 0.019416160439096542
+}
